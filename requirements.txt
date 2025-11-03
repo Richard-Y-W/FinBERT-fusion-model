@@ -1,0 +1,10 @@
+torch==2.4.0
+transformers==4.44.2
+accelerate==0.34.2
+tqdm
+pandas
+numpy
+scikit-learn
+yfinance
+matplotlib
+seaborn

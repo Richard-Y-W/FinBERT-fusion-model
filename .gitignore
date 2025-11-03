@@ -1,0 +1,22 @@
+ # Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Envs / caches
+.venv/
+.conda/
+.ipynb_checkpoints/
+.huggingface/
+transformers_cache/
+datasets/
+
+# Data & models
+data/
+models/
+
+# OS
+.DS_Store
+Thumbs.db
