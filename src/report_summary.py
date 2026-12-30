@@ -135,7 +135,7 @@ def main():
 - Price-only accuracy: **{acc_price:.3f}**
 - Fusion (FinBERT + price) accuracy: **{acc_fusion:.3f}**
 - AUC improvement: **{auc_fusion - auc_price:.3f}**
-- ✅ Sentiment fusion improves prediction accuracy by **{gain:.2f}%**
+- Accuracy change from adding sentiment: **{gain:+.2f} percentage points**
 
 ![Accuracy Comparison](figs/accuracy_comparison.png)
 ![ROC Comparison](figs/roc_comparison_final.png)
